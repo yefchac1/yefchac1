@@ -4,7 +4,6 @@
 ---
 
 ![About Me](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=24&duration=3000&pause=2000&color=F7F7F7&width=600&lines=About+Me%3A)
-
 - Cybersecurity student at the University of South Florida.
 - Former Software Engineering Intern at Publix Technology.
 - Interested in software development, cybersecurity, and new technologies.
@@ -21,7 +20,6 @@
 ---
 
 ![Currently Learning and Building](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=24&duration=3000&pause=2000&color=F7F7F7&width=600&lines=Currently+Learning+%26+Building%3A)
-
 - Hardware integration and programming in C.
 - Financial data analysis and automation tools.
 - Self-hosted services and home server infrastructure.
@@ -35,4 +33,3 @@ One of the things I enjoy most about technology is the freedom it gives me to cr
 
 One of my biggest personal goals is to build my own autonomous robot that can follow me around, interact with me, and serve as a personal assistant. Hopefully, I'll get to share that project here someday. :)
 
-Outside of technology, I'm a big fan of football, Formula 1, anime, and music.
