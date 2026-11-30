@@ -1,5 +1,4 @@
-![Helloo!](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=32&duration=3000&pause=2000&repeat=false&color=F7F7F7&width=600&lines=Helloo!)
-
+![Helloo!](https://readme-typing-svg.demolab.com/?font=IBM+Plex+Mono&weight=500&size=32&duration=3000&pause=2000&repeat=true&color=F7F7F7&width=600&lines=Helloo!)
 ---
 
 ![About Me](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=24&duration=3000&pause=2000&repeat=false&color=F7F7F7&width=600&lines=About+Me%3A)
