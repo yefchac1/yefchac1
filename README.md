@@ -1,5 +1,5 @@
 
-![Hello there!](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=32&duration=3000&pause=2000&color=F7F7F7&width=600&lines=Hello+there!)
+![Helloo!](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=32&duration=3000&pause=2000&color=F7F7F7&width=600&lines=Hello+there!)
 
 ---
 
