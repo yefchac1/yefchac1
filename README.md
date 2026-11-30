@@ -30,6 +30,10 @@
 
 ![A Little More About Me](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=24&duration=3000&pause=2000&repeat=false&color=F7F7F7&width=600&lines=A+Little+More+About+Me%3A)
 
-One of the things I enjoy most about technology is the freedom it gives me to create. I've always been interested in combining software and hardware, especially when it comes to building things that can interact with the real world.
+One of the things I enjoy most about technology is the freedom it gives to create. I've always been interested in combining software and hardware, especially when it comes to building things that can interact with the real world.
 
-One of my biggest personal goals is to build my own autonomous robot that can follow me around, interact with me, and serve as a personal assistant. Hopefully, I'll get to share that project here someday. :)
+One of my biggest personal goals is to build my own autonomous robot buddy that can follow me around, interact with me, and serve as a personal assistant. Hopefully, I'll get to share that project here someday. :)
+
+---
+
+*Long live open source!*
