@@ -3,9 +3,9 @@
 
 ![About Me](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=24&duration=3000&pause=2000&repeat=false&color=F7F7F7&width=600&lines=About+Me%3A)
 
-- Cybersecurity student at the University of South Florida.
+- B.S. in Cybersecurity from the University of South Florida.
 - Former Software Engineering Intern at Publix Technology.
-- Interested in software development, cybersecurity, and new technologies.
+- Interested in software engineering, systems programming, and cybersecurity.
 - Originally from Venezuela, currently based in Tampa, FL.
 
 ---
@@ -13,7 +13,7 @@
 ![Languages and Tools](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=24&duration=3000&pause=2000&repeat=false&color=F7F7F7&width=600&lines=Languages+and+Tools%3A)
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,c,python,dotnet,azure,docker,linux,git,github,visualstudio,vscode" />
+  <img src="https://skillicons.dev/icons?i=cs,cpp,c,python,dotnet,azure,docker,linux,git,github,visualstudio,vscode" />
 </p>
 
 ---
